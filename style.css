@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.profile-img {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.intro {
+  font-size: 1rem;
+  opacity: 0.9;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  background: #00e5ff;
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00bcd4;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* Modal */
+.modal {
+  background: #ffffff;
+  color: #000;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  transform: scale(0.9);
+  transition: 0.3s ease;
+}
+
+.modal h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.modal ul {
+  list-style: none;
+  margin-bottom: 20px;
+}
+
+.modal ul li {
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.95rem;
+}
+
+.close-btn {
+  background: #ff5252;
+  color: #fff;
+  width: 100%;
+}
+
+.close-btn:hover {
+  background: #e53935;
+}
+
+/* Active Modal */
+.overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.overlay.active .modal {
+  transform: scale(1);
+}
